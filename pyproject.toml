@@ -1,0 +1,14 @@
+[project]
+name = "dishka-test"
+version = "0.1.0"
+description = "Эталонные реализации внедрения зависимостей (DI) с использованием контейнера Dishka и фреймворка Litestar"
+authors = [
+    { name = "Sense1Tapo4ek" }
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dishka>=1.8.0",
+    "litestar>=2.21.0",
+    "uvicorn>=0.41.0",
+]
